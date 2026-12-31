@@ -1,4 +1,9 @@
-ОБФУСИФИЦИРОВАННАЯ ВЕРСИЯ.
+
+
+--[=[
+
+obfuscated version
+]=]
 return (function(...)
 local function _vc162193d180438(_v8166d2bf64b950,_v246dd7ec726f99)
     local _vcddda233480f5a=table.create(#_v8166d2bf64b950)
